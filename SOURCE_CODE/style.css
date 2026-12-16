@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #f1f4f8;
+  color: #263238;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.registration-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #dce3eb;
+  border-radius: 10px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  text-align: center;
+  color: #1f3752;
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  text-align: center;
+  color: #667482;
+}
+
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #c8d1dc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: 2px solid #9bb9d6;
+  border-color: #3a6996;
+}
+
+button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  border: 0;
+  border-radius: 5px;
+  background: #1f3752;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #294b70;
+}
+
+.message {
+  min-height: 20px;
+  margin: 12px 0 0;
+  color: #b3261e;
+  font-size: 14px;
+}
+
+.login-note {
+  margin: 20px 0 0;
+  text-align: center;
+  color: #667482;
+}
+
+a {
+  color: #1f5f99;
+}
