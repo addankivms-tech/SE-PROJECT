@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 🔐 User Registration System
 
 ### A simple, structured approach to user account creation and management.
@@ -6,7 +6,6 @@
 A web-based academic project focused on validating user information,
 preventing duplicate accounts, and handling credentials more safely.
 
-`<br/>`{=html}
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-Backend-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -14,10 +13,10 @@ preventing duplicate accounts, and handling credentials more safely.
 ![HTML5](https://img.shields.io/badge/HTML5-Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-`<br/>`{=html}
+
 
 **Academic Project · Software Engineering · 2026--27**
-:::
+
 
 ------------------------------------------------------------------------
 
@@ -74,7 +73,7 @@ should be confirmed in the source code.*
 
 ## 🧰 Technology stack
 
-::: {align="center"}
+
         Layer        Technology
   ------------------ ---------------------------
        Frontend      HTML5 · CSS3 · JavaScript
@@ -284,7 +283,7 @@ The academic report follows five Software Engineering phases:
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 ### Built as part of an academic Software Engineering project.
 
 **User Registration System** · 2026--27
